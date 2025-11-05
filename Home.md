@@ -70,6 +70,8 @@ The key advantage is speed and scale - instead of manually searching through tho
 
 Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). The images were kept at low 28x28 resolution for the example to run on a development laptop. 
 <img width="1765" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/ac0a60a0-dacd-47c2-a2d9-e498806021fe" />
+Distribution of image labels added to the RAG store.
+<img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/dda1cfae-ac59-4347-aafd-e000c1876c84" />
 The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below.
 <img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
