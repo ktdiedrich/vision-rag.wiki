@@ -66,8 +66,8 @@ In the `vision-rag` project specifically:
     * Share embeddings instead of raw images. 
     * Federated learning across institutions without data sharing.
 
-# Key advantage of build a RAG-store of images.
-The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features!
+# Key advantage of building a RAG-store of images.
+The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features. 
 
 # Development [code](https://github.com/ktdiedrich/vision-rag)
 
