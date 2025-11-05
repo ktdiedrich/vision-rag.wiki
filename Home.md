@@ -45,9 +45,9 @@ Outcome prediction based on similar historical cases
 In the OrganSMNIST Example in the tests:
 In the `vision-rag` project specifically:
 
-Query: "Find CT scans with similar liver appearance"
-Result: Retrieve top-5 most similar liver scans from the database
-Use: Compare healthy vs diseased patterns, study anatomical variations
+* Query: "Find CT scans with similar liver appearance"
+* Result: Retrieve top-5 most similar liver scans from the database
+* Use: Compare healthy vs diseased patterns, study anatomical variations
 
 
 ## Advanced Use Cases:
@@ -59,12 +59,12 @@ Use: Compare healthy vs diseased patterns, study anatomical variations
 
 * Real-time Clinical Decision Support
 
-    During procedure: "Are there similar cases to guide this intervention?"
-    Emergency medicine: Fast retrieval of relevant imaging patterns
+    * During procedure: "Are there similar cases to guide this intervention?"
+    * Emergency medicine: Fast retrieval of relevant imaging patterns
 
 * Privacy-Preserving Research
-    Share embeddings instead of raw images. 
-    Federated learning across institutions without data sharing.
+    * Share embeddings instead of raw images. 
+    * Federated learning across institutions without data sharing.
 
 # Key advantage of build a RAG-store of images.
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features!
