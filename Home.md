@@ -54,16 +54,17 @@ Use: Compare healthy vs diseased patterns, study anatomical variations
 
 * Multi-modal RAG
 
-Combine images + radiology reports + patient demographics
-"Find similar kidney cases in patients aged 50-60 with diabetes"
-Real-time Clinical Decision Support
+    Combine images + radiology reports + patient demographics
+    "Find similar kidney cases in patients aged 50-60 with diabetes"
 
-* During procedure: "Are there similar cases to guide this intervention?"
-Emergency medicine: Fast retrieval of relevant imaging patterns
+* Real-time Clinical Decision Support
+
+    During procedure: "Are there similar cases to guide this intervention?"
+    Emergency medicine: Fast retrieval of relevant imaging patterns
 
 * Privacy-Preserving Research
-Share embeddings instead of raw images. 
-Federated learning across institutions without data sharing.
+    Share embeddings instead of raw images. 
+    Federated learning across institutions without data sharing.
 
 # Key advantage of build a RAG-store of images.
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features!
