@@ -68,7 +68,7 @@ The key advantage is speed and scale - instead of manually searching through tho
 
 # Development [code](https://github.com/ktdiedrich/vision-rag)
 
-Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/).
+Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). The images were kept at low 28x28 resolution for the example to run on a development laptop. 
 <img width="1765" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/ac0a60a0-dacd-47c2-a2d9-e498806021fe" />
 The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below.
@@ -81,3 +81,4 @@ A large distinct organ such as the lung returned all lung images.
 Querying for a liver returned a combination of liver and spleen images, possibly because the organs are close together and appear in each others images.
 <img width="1784" height="408" alt="05_search_results_1" src="https://github.com/user-attachments/assets/3410c695-3449-47e0-9547-22c62da4167f" />
 
+Real world versions of this RAG image store can be scaled up to handle higher resolution images. 
