@@ -60,10 +60,12 @@ Real-time Clinical Decision Support
 
 * During procedure: "Are there similar cases to guide this intervention?"
 Emergency medicine: Fast retrieval of relevant imaging patterns
-Privacy-Preserving Research
 
-* Share embeddings instead of raw images
-Federated learning across institutions without data sharing
+* Privacy-Preserving Research
+Share embeddings instead of raw images. 
+Federated learning across institutions without data sharing.
+
+# Key advantage of build a RAG-store of images.
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features!
 
 # Development [code](https://github.com/ktdiedrich/vision-rag)
