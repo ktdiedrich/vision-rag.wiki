@@ -65,3 +65,19 @@ Privacy-Preserving Research
 * Share embeddings instead of raw images
 Federated learning across institutions without data sharing
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features!
+
+# Development [code](https://github.com/ktdiedrich/vision-rag)
+
+Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/).
+<img width="1765" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/ac0a60a0-dacd-47c2-a2d9-e498806021fe" />
+The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
+Organ images of the same type are expected to cluster in encoding space as seen below.
+<img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
+The RAG store is search with input images to find similar images.
+A large distinct organ such as the lung returned all lung images.
+<img width="1784" height="408" alt="05_search_results_4" src="https://github.com/user-attachments/assets/e2fae03e-bf09-489f-a0cf-59ac6e2b6a7f" />
+
+
+Querying for a liver returned a combination of liver and spleen images, possibly because the organs are close together and appear in each others images.
+<img width="1784" height="408" alt="05_search_results_1" src="https://github.com/user-attachments/assets/3410c695-3449-47e0-9547-22c62da4167f" />
+
