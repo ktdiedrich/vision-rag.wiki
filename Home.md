@@ -5,10 +5,9 @@ This is a RAG (Retrieval-Augmented Generation) store of medical images that has 
 ## Clinical Applications:
 
 ### Diagnostic Support
-
-Find similar cases: "Show me CT scans that look like this patient's liver lesion"
-Second opinions: Compare current case with historical diagnosed cases
-Rare disease identification: Find similar patterns in uncommon conditions
+  * Find similar cases: "Show me CT scans that look like this patient's liver lesion"
+  * Second opinions: Compare current case with historical diagnosed cases
+  * Rare disease identification: Find similar patterns in uncommon conditions
 
 ### Treatment Planning
 
@@ -18,9 +17,9 @@ Compare pre/post treatment images across patient cohorts
 
 ### Medical Education
 
-* Teaching files: "Find examples of pancreatic tumors for resident training"
-* Case-based learning: Build curriculum with similar real-world examples
-* Board exam preparation with retrieved similar cases
+  * Teaching files: "Find examples of pancreatic tumors for resident training"
+  * Case-based learning: Build curriculum with similar real-world examples
+  * Board exam preparation with retrieved similar cases
 
 ## Research Applications:
 
@@ -32,37 +31,36 @@ Identify patients for clinical trials based on imaging patterns
 
 ### Longitudinal Studies
 
-Track disease progression by comparing similar cases over time
-Population health analysis across imaging archives
-Outcome prediction based on similar historical cases
+  * Track disease progression by comparing similar cases over time
+  * Population health analysis across imaging archives
+  * Outcome prediction based on similar historical cases
 
 ### Quality Assurance
 
-* Find outlier images that don't match expected patterns 
-* Protocol validation by comparing image quality
-* Equipment calibration checks
+  * Find outlier images that don't match expected patterns 
+  * Protocol validation by comparing image quality
+  * Equipment calibration checks
 
 In the OrganSMNIST Example in the tests:
-In the `vision-rag` project specifically:
 
-* Query: "Find CT scans with similar liver appearance"
-* Result: Retrieve top-5 most similar liver scans from the database
-* Use: Compare healthy vs diseased patterns, study anatomical variations
+  * Query: "Find CT scans with similar liver appearance"
+  * Result: Retrieve top-5 most similar liver scans from the database
+  * Use: Compare healthy vs diseased patterns, study anatomical variations
 
 
 ## Advanced Use Cases:
 
-* Multi-modal RAG
+  * Multi-modal RAG
 
     Combine images + radiology reports + patient demographics
     "Find similar kidney cases in patients aged 50-60 with diabetes"
 
-* Real-time Clinical Decision Support
+  * Real-time Clinical Decision Support
 
     * During procedure: "Are there similar cases to guide this intervention?"
     * Emergency medicine: Fast retrieval of relevant imaging patterns
 
-* Privacy-Preserving Research
+  * Privacy-Preserving Research
     * Share embeddings instead of raw images. 
     * Federated learning across institutions without data sharing.
 
