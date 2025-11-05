@@ -11,9 +11,9 @@ This is a RAG (Retrieval-Augmented Generation) store of medical images that has 
 
 ### Treatment Planning
 
-Retrieve cases with similar anatomy for surgical planning
-Find previous treatment outcomes for similar presentations
-Compare pre/post treatment images across patient cohorts
+  * Retrieve cases with similar anatomy for surgical planning
+  * Find previous treatment outcomes for similar presentations
+  * Compare pre/post treatment images across patient cohorts
 
 ### Medical Education
 
