@@ -85,4 +85,4 @@ A large distinct organ such as the lung returned all lung images.
 Querying for a liver returned a combination of liver and spleen images, possibly because the organs are close together and appear in each others images.
 <img width="1784" height="408" alt="05_search_results_1" src="https://github.com/user-attachments/assets/3410c695-3449-47e0-9547-22c62da4167f" />
 
-Real world versions of this RAG image store can be scaled up to handle higher resolution images. 
+Real world versions of this RAG image store can be scaled up to handle higher resolution images, larger numbers of images and various kinds of images plus other types of data to make a multi-modal RAG. 
