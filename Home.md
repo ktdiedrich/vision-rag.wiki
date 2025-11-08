@@ -4,8 +4,15 @@ This is a RAG (Retrieval-Augmented Generation) store of medical images that has 
 
 ## [Image Service](https://github.com/ktdiedrich/vision-rag/wiki/Image%E2%80%90Service)
 
-Vision-RAG is an Image service for looking up and retrieving images by text label or by querying an image to look for similar images.
+Vision-RAG is MCP Server for looking up and retrieving images by text label or by querying an image to look for similar images.
+    ↓ (provides tools)
+- search_similar_images
+- search_by_label
+- add_image
+- get_statistics
+- list_available_labels
 
+### AI Agents can connect to Vision-RAG
 
 ## Clinical Applications:
 
