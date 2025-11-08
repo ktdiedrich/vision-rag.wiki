@@ -1,4 +1,4 @@
-# Image service agent
+# Image MCP service 
 
 ## Retrieve images by label 
 
