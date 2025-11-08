@@ -69,22 +69,25 @@ The key advantage is speed and scale - instead of manually searching through tho
 
 # Development [code](https://github.com/ktdiedrich/vision-rag)
 
-Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). The images were kept at low 28x28 resolution for the example to run on a development laptop. 
-<img width="1765" height="1477" alt="01
+Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). 
 <img width="1765" height="1477" alt="input_to_rag_store" src="https://github.com/user-attachments/assets/12bf4c7f-b84e-4928-9199-f9066f675da0" />
-_input_images_to_rag" src="https://github.com/user-attachments/assets/ac0a60a0-dacd-47c2-a2d9-e498806021fe" />
+
 
 Distribution of image labels added to the RAG store.
 <img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/dda1cfae-ac59-4347-aafd-e000c1876c84" />
 The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below.
+
 <img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
 The RAG store is search with input images to find similar images.
-A large distinct organ such as the lung returned all lung images.
-<img width="1784" height="408" alt="05_search_results_4" src="https://github.com/user-attachments/assets/e2fae03e-bf09-489f-a0cf-59ac6e2b6a7f" />
+
+A large distinct organ such as the lung returned mostly lung images.
+<img width="1784" height="408" alt="search_results_4" src="https://github.com/user-attachments/assets/27b4277f-3057-4f98-88a5-ec97391cd368" />
 
 
-Querying for a liver returned a combination of liver and spleen images, possibly because the organs are close together and appear in each others images.
-<img width="1784" height="408" alt="05_search_results_1" src="https://github.com/user-attachments/assets/3410c695-3449-47e0-9547-22c62da4167f" />
+
+Querying for a liver returned a combination of liver, lung and spleen images, possibly because the organs are close together and appear in each others images.
+<img width="1784" height="408" alt="search_results_3" src="https://github.com/user-attachments/assets/55b40405-9997-4096-ac91-2681dd502548" />
+
 
 Real world versions of this RAG image store can be scaled up to handle higher resolution images, larger numbers of images and various kinds of images plus other types of data to make a multi-modal RAG. 
