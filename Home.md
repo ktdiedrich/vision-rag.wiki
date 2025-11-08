@@ -12,7 +12,7 @@ Vision-RAG is MCP Server for looking up and retrieving images by text label or b
 - get_statistics
 - list_available_labels
 
-### [AI Agents](https://github.com/ktdiedrich/vision-rag/wiki/AI-Agent-clients) can connect to Vision-RAG
+### [AI Agents](https://github.com/ktdiedrich/vision-rag/wiki/AI-Agent-clients) can connect to Vision-RAG MCP service
 
 ### Clinical and research [applications](https://github.com/ktdiedrich/vision-rag/wiki/Applications)
 
