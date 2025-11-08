@@ -2,7 +2,7 @@
 
 This is a RAG (Retrieval-Augmented Generation) store of medical images that has many powerful clinical and research applications.
 
-## Image service
+## [Image Service](https://github.com/ktdiedrich/vision-rag/wiki/Image%E2%80%90Service)
 
 Vision-RAG is an Image service for looking up and retrieving images by text label or by querying an image to look for similar images.
 
