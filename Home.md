@@ -19,7 +19,7 @@ Vision-RAG is MCP Server for looking up and retrieving images by text label or b
 # Key advantage of building a RAG-store of images.
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features. 
 
-# Development [code](https://github.com/ktdiedrich/vision-rag)
+# Visualization of usage
 
 Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). 
 <img width="1765" height="1477" alt="input_to_rag_store" src="https://github.com/user-attachments/assets/12bf4c7f-b84e-4928-9199-f9066f675da0" />
