@@ -25,8 +25,8 @@ The key advantage is speed and scale - instead of manually searching through tho
 Medical images of specific organs are collected with organ labels were obtained from [MedMNIST](https://medmnist.com/). 
 <img width="1765" height="1477" alt="input_to_rag_store" src="https://github.com/user-attachments/assets/12bf4c7f-b84e-4928-9199-f9066f675da0" />
 
-
-Distribution of image labels added to the RAG store.
+## Distribution 
+Distribution of image labels added to the RAG store. Need coverage of rare labels to be able to classify those types.
 <img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/dda1cfae-ac59-4347-aafd-e000c1876c84" />
 
 ## Embedding
