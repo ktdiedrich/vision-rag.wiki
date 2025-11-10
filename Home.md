@@ -28,11 +28,16 @@ Medical images of specific organs are collected with organ labels were obtained 
 
 Distribution of image labels added to the RAG store.
 <img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/dda1cfae-ac59-4347-aafd-e000c1876c84" />
+
+## Embedding
 The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below.
 
 <img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
 The RAG store is search with input images to find similar images.
+
+## Search "unknown" query for nearest neighbors
+Most of N nearest neighbors is the RAG store's prediction of the label.
 
 A large distinct organ such as the lung returned mostly lung images.
 <img width="1784" height="408" alt="search_results_4" src="https://github.com/user-attachments/assets/27b4277f-3057-4f98-88a5-ec97391cd368" />
