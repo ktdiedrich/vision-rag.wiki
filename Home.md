@@ -33,8 +33,13 @@ Distribution of image labels added to the RAG store. Need sufficient coverage of
 The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below. Images with multiple organs in the field of view (FOV) may overlap more. 
 
+### Dimensionality reduction 
+
+t-Distributed Stochastic Neighbor Embedding (tSNE) to reduce dimensionality to visualize potential clustering in embedding space. 
 <img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
-The RAG store is search with input images to find similar images.
+
+
+## The RAG store is searched with input query images to find similar images.
 
 ## Search "unknown" query for nearest neighbors
 Most of N nearest neighbors is the RAG store's prediction of the label.
