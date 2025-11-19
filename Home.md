@@ -30,13 +30,20 @@ Distribution of image labels added to the RAG store. Need sufficient coverage of
 <img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/dda1cfae-ac59-4347-aafd-e000c1876c84" />
 
 ## Embedding
-The images are encoded in to vectors with the [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32)and stored in the vector database [ChromaDB](https://www.trychroma.com/)
+The images are encoded in to vectors with an embedding model and stored in the vector database [ChromaDB](https://www.trychroma.com/)
 Organ images of the same type are expected to cluster in encoding space as seen below. Images with multiple organs in the field of view (FOV) may overlap more. 
 
-### Dimensionality reduction 
+### [CLIP ViT-B-32 model](https://huggingface.co/sentence-transformers/clip-ViT-B-32) model. 
 
-t-Distributed Stochastic Neighbor Embedding (tSNE) to reduce dimensionality to visualize potential clustering in embedding space. 
+#### CLIP t-Distributed Stochastic Neighbor Embedding (tSNE) to reduce dimensionality to visualize potential clustering in embedding space. 
 <img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/36161ea5-536e-41a0-9ce8-ed5c2881a1b8" />
+
+
+### [DINO dino-vits8](https://huggingface.co/facebook/dino-vits8) embedding model
+
+#### DINO t-Distributed Stochastic Neighbor Embedding (tSNE) to reduce dimensionality to visualize potential clustering in embedding space. 
+<img width="1465" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/fdce8d7e-53c5-4627-8eda-b30c0503b303" />
+DINO embedding created more distinct clustering.
 
 
 ## The RAG store is searched with input query images to find similar images.
