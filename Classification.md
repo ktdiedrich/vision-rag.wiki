@@ -1,0 +1,45 @@
+# Classification
+
+Vision RAG can be used to classify images. 
+
+Pneumonia example.
+
+## Upload images to the RAG store
+<img width="1765" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/50cd38bd-78e6-4cf6-9ad9-aea3321a0800" />
+
+## Distribution of stored images
+<img width="1484" height="882" alt="02_label_distribution" src="https://github.com/user-attachments/assets/46e88112-3de1-4c32-b450-53a48e1b530b" />
+
+
+## Encode images in to embedding space
+<img width="1463" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/607b542e-6abb-4742-8c08-c4588798faf2" />
+
+## Find the majority label of k=11 nearest neighbors of each unknown test image
+
+<img width="3584" height="409" alt="05_search_results_1" src="https://github.com/user-attachments/assets/9deaa6cf-e2e7-4c28-bd8d-fc18935fe82f" />
+
+<img width="3584" height="409" alt="05_search_results_2" src="https://github.com/user-attachments/assets/95ca148d-8dcb-4dba-8eb2-3173341e646f" />
+
+# Confusion matrix
+<img width="1111" height="882" alt="07_confusion_matrix_large" src="https://github.com/user-attachments/assets/4d4953ce-fce8-43f0-8a24-4fd7973e69ac" />
+
+## Per label classification metrics
+<img width="1484" height="882" alt="07_per_label_metrics_large" src="https://github.com/user-attachments/assets/73544391-7ed9-4453-af98-302d7fe7a813" />
+
+## ROC Curve
+
+<img width="1184" height="882" alt="08_roc_curve_large" src="https://github.com/user-attachments/assets/0be6d094-5bb0-4ef4-bc9e-d23fedd90395" />
+The curve shows the trade-off between True Positive Rate (TPR / Sensitivity / Recall) and False Positive Rate (FPR) across all possible classification thresholds.
+X axis: False Positive Rate (FPR) = FP / (FP + TN)
+Fraction of negative cases incorrectly classified as positive.
+Y axis: True Positive Rate (TPR) = TP / (TP + FN)
+Fraction of positive cases correctly classified (same as Recall).
+
+# Precision-Recall (PR) Curve
+
+<img width="1184" height="882" alt="09_pr_curve_large" src="https://github.com/user-attachments/assets/ad281e8f-24d7-4369-94b8-dd7c72d909a7" />
+Precision-Recall (PR) or AP (Average Precision) is more informative when the positive class is rare (imbalanced datasets), because PR focuses on positive predictions' quality (precision), not overall false positive count.
+Precision = TP / (TP + FP)
+Recall (TPR) = TP / (TP + FN)
+
+
