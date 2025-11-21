@@ -25,9 +25,9 @@ Pneumonia example.
 
 ## Per label classification metrics
 <img width="1484" height="882" alt="07_per_label_metrics_large" src="https://github.com/user-attachments/assets/73544391-7ed9-4453-af98-302d7fe7a813" />
-* Precision = TP / (TP + FP) Measures: how accurate the positive predictions are.
-* Recall (a.k.a. sensitivity, true positive rate): Recall = TP / (TP + FN) Measures: how many actual positives were correctly detected.
-* F1 score: harmonic mean of Precision and Recall: F1 = 2 * (Precision * Recall) / (Precision + Recall) Balances precision & recall; high F1 means both are high.
+1. Precision = TP / (TP + FP) Measures: how accurate the positive predictions are.
+1. Recall (a.k.a. sensitivity, true positive rate): Recall = TP / (TP + FN) Measures: how many actual positives were correctly detected.
+1. F1 score: harmonic mean of Precision and Recall: F1 = 2 * (Precision * Recall) / (Precision + Recall) Balances precision & recall; high F1 means both are high.
 
 ## ROC Curve
 
