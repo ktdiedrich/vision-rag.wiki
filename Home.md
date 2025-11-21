@@ -16,6 +16,8 @@ Vision-RAG is MCP Server for looking up and retrieving images by text label or b
 
 ### Clinical and research [applications](https://github.com/ktdiedrich/vision-rag/wiki/Applications)
 
+One key use is as an image classification system - [pneumonia classification example](https://github.com/ktdiedrich/vision-rag/wiki/Classification)
+
 # Key advantage of building a RAG-store of images.
 The key advantage is speed and scale - instead of manually searching through thousands of images, the RAG store instantly finds the most visually similar cases based on learned features. 
 
