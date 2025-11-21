@@ -16,9 +16,9 @@ Pneumonia example.
 
 ## Find the majority label of k=11 nearest neighbors of each unknown test image
 
-<img width="3584" height="409" alt="05_search_results_1" src="https://github.com/user-attachments/assets/9deaa6cf-e2e7-4c28-bd8d-fc18935fe82f" />
+<img width="1600" height="409" alt="05_search_results_1" src="https://github.com/user-attachments/assets/9deaa6cf-e2e7-4c28-bd8d-fc18935fe82f" />
 
-<img width="3584" height="409" alt="05_search_results_2" src="https://github.com/user-attachments/assets/95ca148d-8dcb-4dba-8eb2-3173341e646f" />
+<img width="1600" height="409" alt="05_search_results_2" src="https://github.com/user-attachments/assets/95ca148d-8dcb-4dba-8eb2-3173341e646f" />
 
 # Confusion matrix
 <img width="1111" height="882" alt="07_confusion_matrix_large" src="https://github.com/user-attachments/assets/4d4953ce-fce8-43f0-8a24-4fd7973e69ac" />
