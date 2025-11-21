@@ -14,6 +14,12 @@ Pneumonia example.
 ## Encode images in to embedding space
 <img width="1463" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/607b542e-6abb-4742-8c08-c4588798faf2" />
 
+Embeddings of different labels cluster separately. 
+
+facebook/dino-vits8 is a self-supervised DINO (Distillation with No Labels) model that uses a Vision Transformer (ViT) backbone.
+“vits8” indicates a smaller ViT with patch size = 8 (image split into 8×8 patches).
+The model produces high-quality, semantically meaningful image representations suitable for clustering, retrieval, and downstream tasks — even without labels during training.
+
 ## Find the majority label of k=11 nearest neighbors of each unknown test image
 
 <img width="1600" height="409" alt="05_search_results_1" src="https://github.com/user-attachments/assets/9deaa6cf-e2e7-4c28-bd8d-fc18935fe82f" />
