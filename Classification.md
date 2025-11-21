@@ -2,7 +2,7 @@
 
 Vision RAG can be used to classify images. 
 
-Pneumonia example.
+Pneumonia example. Classify lung x-rays pneumonia status. 
 
 Reusable model evaluation and visualization code as [here](https://github.com/ktdiedrich/vision-rag/blob/main/vision_rag/visualization.py).
 
