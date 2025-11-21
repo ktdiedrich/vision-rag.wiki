@@ -4,6 +4,8 @@ Vision RAG can be used to classify images.
 
 Pneumonia example.
 
+Reusable model evaluation and visualization code as [here](https://github.com/ktdiedrich/vision-rag/blob/main/vision_rag/visualization.py).
+
 ## Upload images to the RAG store
 <img width="1765" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/50cd38bd-78e6-4cf6-9ad9-aea3321a0800" />
 
