@@ -22,6 +22,13 @@ facebook/dino-vits8 is a self-supervised DINO (Distillation with No Labels) mode
 “vits8” indicates a smaller ViT with patch size = 8 (image split into 8×8 patches).
 The model produces high-quality, semantically meaningful image representations suitable for clustering, retrieval, and downstream tasks — even without labels during training.
 
+### GPU acceleration of encoder
+
+The Encoding is speed up by running on the GPU [code](https://github.com/ktdiedrich/vision-rag/blob/main/vision_rag/encoder.py).
+Monitor GPU usage with `watch -n 2 nvidia-smi`
+<img width="1142" height="504" alt="Screenshot 2025-11-21 111729" src="https://github.com/user-attachments/assets/38cef6aa-9b25-4ab7-b8dd-9f58280cdab1" />
+
+
 ## Find the majority label of k=11 nearest neighbors of each unknown test image
 
 <img width="1600" height="409" alt="05_search_results_1" src="https://github.com/user-attachments/assets/9deaa6cf-e2e7-4c28-bd8d-fc18935fe82f" />
