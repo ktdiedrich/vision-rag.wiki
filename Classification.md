@@ -23,6 +23,8 @@ Pneumonia example.
 # Confusion matrix
 <img width="1111" height="882" alt="07_confusion_matrix_large" src="https://github.com/user-attachments/assets/4d4953ce-fce8-43f0-8a24-4fd7973e69ac" />
 
+Summarizes how a classification model performs by comparing predicted labels against ground-truth labels.
+
 ## Per label classification metrics
 <img width="1484" height="882" alt="07_per_label_metrics_large" src="https://github.com/user-attachments/assets/73544391-7ed9-4453-af98-302d7fe7a813" />
 
