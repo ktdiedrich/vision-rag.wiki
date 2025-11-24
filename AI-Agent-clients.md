@@ -15,8 +15,8 @@ Configuration:
       "command": "wsl",
       "args": [
         "-e",
-        "/home/$USERNAME/code/medical-research-workspace/vision-rag/.venv/bin/python3",
-        "/home/$USERNAME/code/medical-research-workspace/vision-rag/scripts/run_service.py",
+        "/home/$USERNAME/code/vision-rag/.venv/bin/python3",
+        "/home/$USERNAME/code/vision-rag/scripts/run_service.py",
         "--mode",
         "mcp"
       ]
