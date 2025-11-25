@@ -2,17 +2,16 @@
 
 ## Input images 
 
-Input images may not be well represented in the model training set.
-
-Optical coherence tomography (OCT) images are not commonly used to train models.
+Input images may not be well represented in pretrained model training sets.
+Optical coherence tomography (OCT) images are not commonly used to train foundation models.
 
 Sample OCT images. 
 <img width="1786" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/791297d7-bcda-4a95-a722-45becc4b7481" />
 
 
-## Untuned model 
+## Untuned for OCT model 
 
-### Embeddings with untuned model 
+### OCT image embeddings with untuned model 
 
 Embedding the OCT images with untuned [facebook/dino-vits8](https://huggingface.co/facebook/dino-vits8).
 <img width="1508" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/d04c3c54-38c2-41b3-817e-adcd2e542abc" />
