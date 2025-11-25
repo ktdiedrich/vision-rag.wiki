@@ -25,9 +25,23 @@ K=11 Nearest Neighbor classifier on a test set.
 The untuned classifier has ROC AUC = 0.70  
 
 
-### Tuned model
+## Tuned model
 
-Train the model to classifier 1000 sample OCT images before embedding. Then embed OCT images. 
+Train the model to classifier 1000 sample OCT images before embedding. 
+
+### Embed OCT images with tuned model. 
 
 <img width="1490" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/1e2a6e2a-45a2-4c4b-b244-1cb79770fa4c" />
+
 [facebook/dino-vits8](https://huggingface.co/facebook/dino-vits8) model tuned to classify OCT images produces distinct clusters of OCT labels.  
+
+### Tuned classifier
+
+#### ROC AUC of tuned classifer
+<img width="1184" height="882" alt="08_roc_curve_large" src="https://github.com/user-attachments/assets/df68f38a-7cdd-4773-8370-2b8bb5fa24cf" />
+Tuning the model increases the classier AUC on ROC curve. 
+
+
+#### Confusion matrix of tuned classifier
+<img width="1139" height="883" alt="07_confusion_matrix_large" src="https://github.com/user-attachments/assets/0d0af1cc-f62c-4e46-b644-9fb388f6b13a" />
+
