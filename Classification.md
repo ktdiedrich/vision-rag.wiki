@@ -63,4 +63,6 @@ Precision-Recall (PR) or AP (Average Precision) is more informative when the pos
 * Precision = TP / (TP + FP)
 * Recall (TPR) = TP / (TP + FN)
 
+# Tuning
 
+If needed models can be [tuned](https://github.com/ktdiedrich/vision-rag/wiki/tune%E2%80%90model) on specific data to increase embedding clustering and classification performance 
