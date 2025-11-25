@@ -39,7 +39,7 @@ Train the model to classifier 1000 sample OCT images before embedding.
 
 #### Image search is used to find the k=11 nearest neighbor images. 
 
-<img width="3608" height="409" alt="05_search_results_3" src="https://github.com/user-attachments/assets/35f3fd6d-7e96-46b1-9b7e-b66b289db9be" />
+<img width="800" height="100" alt="05_search_results_3" src="https://github.com/user-attachments/assets/35f3fd6d-7e96-46b1-9b7e-b66b289db9be" />
 The label of the most common neighbor is the classification. 
 
 #### ROC AUC of tuned classifier
