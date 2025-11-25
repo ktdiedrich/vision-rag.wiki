@@ -48,6 +48,10 @@ Organ images of the same type are expected to cluster in encoding space as seen 
 DINO embedding created more distinct clustering.
 
 
+### RAG store can be used as a [classifier](https://github.com/ktdiedrich/vision-rag/wiki/Classification)
+
+### [Tune models](https://github.com/ktdiedrich/vision-rag/wiki/tune%E2%80%90model) with by training to increase classification performance
+
 ## The RAG store is searched with input query images to find similar images.
 
 ## Search "unknown" query for nearest neighbors
