@@ -21,6 +21,11 @@ Untuned `facebook/dino-vits8` model which hasn't seen OCT images before produces
 ### Classifier on untuned embeddings
 K=11 Nearest Neighbor classifier on a test set. 
 
+Image search is used to find the k=11 nearest neighbor images. 
+<img width="3608" height="409" alt="05_search_results_3" src="https://github.com/user-attachments/assets/35f3fd6d-7e96-46b1-9b7e-b66b289db9be" />
+
+The label of the most common neighbor is the classification. 
+
 <img width="1184" height="882" alt="08_roc_curve_large" src="https://github.com/user-attachments/assets/a5cdcca3-6c66-4813-b8fc-3aef031139ed" />
 The untuned classifier has ROC AUC = 0.70  
 
