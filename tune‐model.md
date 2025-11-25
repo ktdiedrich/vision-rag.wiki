@@ -1,0 +1,33 @@
+# Tune model
+
+## Input images 
+
+Input images may not be well represented in the model training set.
+
+Optical coherence tomography (OCT) images are not commonly used to train models.
+
+Sample OCT images. 
+<img width="1786" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/791297d7-bcda-4a95-a722-45becc4b7481" />
+
+
+## Untuned model 
+
+### Embeddings with untuned model 
+
+Embedding the OCT images with untuned [facebook/dino-vits8](https://huggingface.co/facebook/dino-vits8).
+<img width="1508" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/d04c3c54-38c2-41b3-817e-adcd2e542abc" />
+Untuned `facebook/dino-vits8` model which hasn't seen OCT images before produces embeddings where the labels overlap.
+
+### Classifier on untuned embeddings
+K=11 Nearest Neighbor classifier on a test set. 
+
+<img width="1184" height="882" alt="08_roc_curve_large" src="https://github.com/user-attachments/assets/a5cdcca3-6c66-4813-b8fc-3aef031139ed" />
+The untuned classifier has ROC AUC = 0.70  
+
+
+### Tuned model
+
+Train the model to classifier 1000 sample OCT images before embedding. Then embed OCT images. 
+
+<img width="1490" height="1182" alt="03_embedding_space_tsne" src="https://github.com/user-attachments/assets/1e2a6e2a-45a2-4c4b-b244-1cb79770fa4c" />
+[facebook/dino-vits8](https://huggingface.co/facebook/dino-vits8) model tuned to classify OCT images produces distinct clusters of OCT labels.  
