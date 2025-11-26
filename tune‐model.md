@@ -50,3 +50,6 @@ Tuning the model increases the classier AUC on ROC curve.
 #### Confusion matrix of tuned classifier
 <img width="1139" height="883" alt="07_confusion_matrix_large" src="https://github.com/user-attachments/assets/0d0af1cc-f62c-4e46-b644-9fb388f6b13a" />
 
+
+#### Per label metrics
+<img width="1480" height="882" alt="07_per_label_metrics_large" src="https://github.com/user-attachments/assets/83175c44-ca20-4c38-8213-19e13abc3778" />
