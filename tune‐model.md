@@ -3,7 +3,7 @@
 ## Input images 
 
 Input images may not be well represented in pretrained model training sets.
-Optical coherence tomography (OCT) images are not commonly used to train foundation models.
+[Optical coherence tomography (OCT)](https://eyewiki.org/Optical_Coherence_Tomography) images are not commonly used to train foundation models.
 
 Sample OCT images. 
 <img width="1786" height="1477" alt="01_input_images_to_rag" src="https://github.com/user-attachments/assets/791297d7-bcda-4a95-a722-45becc4b7481" />
