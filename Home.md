@@ -1,6 +1,6 @@
 # `Vision-RAG`
 
-This is a RAG (Retrieval-Augmented Generation) store of medical images that has many powerful clinical and research applications.
+`Vision-RAG` is a retrieval-Augmented Generation (RAG) store of medical images for image search, image retrieval and image classification.
 
 ## [Image Service](https://github.com/ktdiedrich/vision-rag/wiki/Image%E2%80%90Service)
 
