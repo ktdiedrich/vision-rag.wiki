@@ -36,3 +36,5 @@ Cleanup:
   make clean-images  - Remove image store directories
   make clean-output  - Remove visualization output directories
 ```
+
+Project help and build were automated with [uv](https://github.com/ktdiedrich/vision-rag/blob/main/README.md#activating-the-uv-environment), [TOML](https://github.com/ktdiedrich/vision-rag/blob/main/pyproject.toml) and [make](https://github.com/ktdiedrich/vision-rag/blob/main/Makefile). 
