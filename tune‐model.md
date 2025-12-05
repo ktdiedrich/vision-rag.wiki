@@ -53,3 +53,5 @@ Tuning the model increases the classier AUC on ROC curve.
 
 #### Per label metrics
 <img width="1480" height="882" alt="07_per_label_metrics_large" src="https://github.com/user-attachments/assets/83175c44-ca20-4c38-8213-19e13abc3778" />
+
+Low drusen recall where the model is calling drusen -> choroidal neovascularization because of the overlap between the two in the embedding space. Some additional data may be needed to distinguish. Non imaging data may be needed to create a multi-modal RAG to distinguish. 
